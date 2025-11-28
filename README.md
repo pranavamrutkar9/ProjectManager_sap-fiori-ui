@@ -1,43 +1,57 @@
-## Application Details
-|               |
-| ------------- |
-|**Generation Date and Time**<br>Fri Nov 28 2025 13:44:51 GMT+0000 (Coordinated Universal Time)|
-|**App Generator**<br>SAP Fiori Application Generator|
-|**App Generator Version**<br>1.19.6|
-|**Generation Platform**<br>SAP Business Application Studio|
-|**Template Used**<br>List Report Page V2|
-|**Service Type**<br>SAP System (ABAP Cloud)|
-|**Service URL**<br>https://f80d7f7e-8924-4544-9498-5524e9fd4ff1.abap.us10.hana.ondemand.com/sap/opu/odata/sap/ZUI_STUDENT_PROJECTS_O2|
-|**Module Name**<br>student-projects|
-|**Application Title**<br>Student Project Tracker|
-|**Namespace**<br>|
-|**UI5 Theme**<br>sap_horizon|
-|**UI5 Version**<br>1.139.3|
-|**Enable Code Assist Libraries**<br>False|
-|**Enable TypeScript**<br>False|
-|**Add Eslint configuration**<br>False|
-|**Main Entity**<br>ZO_STUDENT_PROJECTS|
+# 🎓 Student Project Manager - Fiori UI
 
-## student-projects
+A responsive **SAP Fiori Elements** application designed to track and manage student academic projects. Built using **SAP Business Application Studio (BAS)**, this app provides a modern "List Report" and "Object Page" interface driven dynamically by the backend.
 
-An SAP Fiori application.
+---
 
-### Starting the generated app
+## 📸 Application Screenshots
 
--   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated application, run the following from the generated application root folder:
+### 1. The Dashboard (List Report)
+Users can view all projects, search by technology, and filter by status. The columns and filters are generated automatically from the ABAP CDS Annotations.
 
-```
+<img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/d26ecbe7-5560-47bd-922e-b3196c53b5d5" />
+
+### 2. Project Creation (Object Page)
+A clean form to add new projects. The "Create" functionality communicates directly with the RAP Managed Backend.
+
+<img width="1919" height="865" alt="image" src="https://github.com/user-attachments/assets/ae2a6599-d654-49aa-8971-cbca35a6731e" />
+
+
+---
+
+## 🚀 Key Features
+* **Fiori Elements:** Utilizes the standard "List Report" floorplan for enterprise-grade consistency.
+* **OData V2 Integration:** Consumes data live from the SAP BTP ABAP Backend.
+* **Backend-Driven UI:** Layouts are controlled by the API, keeping frontend code minimal.
+* **Responsive:** Fully optimized for Desktop, Tablet, and Mobile devices.
+
+## 🛠️ Tech Stack
+* **Framework:** SAPUI5 (Fiori Elements)
+* **IDE:** SAP Business Application Studio (BAS)
+* **Backend:** SAP BTP ABAP Environment
+* **Deployment:** HTML5 Application Repository (Cloud Foundry)
+
+---
+
+## 🔗 Connected Backend
+This UI relies on the custom ABAP RAP API.
+* **Backend Repository:** (https://github.com/pranavamrutkar9/ProjectManager_sap-odata-api)
+
+## ⚡ How to Run Locally
+Prerequisites: Access to an SAP BTP Trial Account.
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/yourusername/sap-ProjectManager-Fiori-ui.git](https://github.com/yourusername/sap-ProjectManager-Fiori-ui.git)
+    ```
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+3.  **Run the preview:**
+    ```bash
     npm start
-```
+    ```
 
-- It is also possible to run the application using mock data that reflects the OData Service URL supplied during application generation.  In order to run the application with Mock Data, run the following from the generated app root folder:
-
-```
-    npm run start-mock
-```
-
-#### Pre-requisites:
-
-1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
-
-
+---
+*Developed by [Your Name]*
